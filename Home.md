@@ -1,6 +1,6 @@
 ###Welcome to the Seeing Sunset: articles & images wiki!
 
-1. Find, rename, upload images
+1. Find, rename, upload imag2. es
 2. Encode articles using TEI
 3. Upload .xml docs to Drupal
 
